@@ -1,0 +1,278 @@
+
+/* =====================================
+   WATCHLIST V1.0 - AFFILIATE ADAPTATION
+   ===================================== */
+
+#watchlist-app {
+    width: 100%;
+    margin: 24px 0;
+    font-family: inherit;
+    color: inherit;
+}
+
+
+/* SEARCH BAR */
+
+#watchlist-app #wl-search {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+    background: transparent;
+    color: inherit;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+    border-radius: 8px;
+    font: inherit;
+    font-size: 0.9em;
+}
+
+#watchlist-app #wl-search::placeholder {
+    color: inherit;
+    opacity: 0.5;
+}
+
+#watchlist-app #wl-search:focus {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+
+/* CATEGORY FILTER */
+
+#watchlist-app #wl-categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+#watchlist-app .wl-filter {
+    padding: 6px 14px;
+    background: transparent;
+    color: inherit;
+    border: 1px solid rgba(128, 128, 128, 0.5);
+    border-radius: 30px;
+    font: inherit;
+    font-size: 0.8em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#watchlist-app .wl-filter:hover {
+    background: rgba(128, 128, 128, 0.12);
+}
+
+#watchlist-app .wl-filter.active {
+    background: rgba(128, 128, 128, 0.25);
+    border-color: currentColor;
+    font-weight: bold;
+}
+
+
+/* PRODUCT COUNT */
+
+#watchlist-app #wl-count {
+    font-size: 0.75em;
+    opacity: 0.65;
+    margin: 12px 0 16px;
+}
+
+
+/* MAIN GRID */
+
+#watchlist-app #wl-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+
+/* PRODUCT CARD */
+
+#watchlist-app .wl-card {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    min-width: 0;
+    margin: 0;
+    padding: 16px;
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    border-radius: 12px;
+    background: rgba(128, 128, 128, 0.04);
+    transition: background 0.2s, border-color 0.2s;
+}
+
+#watchlist-app .wl-card:hover {
+    background: rgba(128, 128, 128, 0.09);
+    border-color: rgba(128, 128, 128, 0.6);
+}
+
+
+/* PRODUCT HEADER */
+
+#watchlist-app .wl-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+
+/* SVG ICON */
+
+#watchlist-app .wl-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    background: rgba(128, 128, 128, 0.12);
+    border-radius: 10px;
+    color: inherit;
+}
+
+#watchlist-app .wl-icon svg {
+    display: block;
+    width: 24px;
+    height: 24px;
+    max-width: 100%;
+    color: inherit;
+}
+
+
+/* PRODUCT HEADING */
+
+#watchlist-app .wl-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+#watchlist-app .wl-category {
+    display: block;
+    font-size: 0.75em;
+    line-height: 1.3;
+    opacity: 0.65;
+    margin: 0 0 3px;
+    overflow-wrap: anywhere;
+}
+
+#watchlist-app .wl-card h3 {
+    font-size: 1.05em;
+    font-weight: 700;
+    line-height: 1.35;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* PRODUCT DESCRIPTION */
+
+#watchlist-app .wl-notes {
+    font-size: 0.85em;
+    line-height: 1.6;
+    margin: 0 0 14px;
+    overflow-wrap: anywhere;
+}
+
+
+/* LINKS CONTAINER */
+
+#watchlist-app .wl-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid rgba(128, 128, 128, 0.2);
+}
+
+
+/* LINK BUTTONS */
+
+#watchlist-app .wl-links a {
+    display: inline-flex;
+    align-items: center;
+    box-sizing: border-box;
+    max-width: 100%;
+    padding: 6px 10px;
+    margin: 0;
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-radius: 6px;
+    font-size: 0.75em;
+    line-height: 1.4;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: background 0.2s, border-color 0.2s;
+}
+
+#watchlist-app .wl-links a:hover {
+    background: rgba(128, 128, 128, 0.15);
+    border-color: currentColor;
+}
+
+#watchlist-app .wl-shop-link {
+    background: rgba(128, 128, 128, 0.12);
+    font-weight: 600;
+}
+
+#watchlist-app .wl-links a:focus-visible,
+#watchlist-app .wl-filter:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+
+
+/* EMPTY STATE */
+
+#watchlist-app .wl-empty {
+    grid-column: 1 / -1;
+    padding: 24px 0;
+    text-align: center;
+    opacity: 0.7;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    #watchlist-app #wl-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #watchlist-app .wl-card {
+        padding: 14px;
+    }
+
+    #watchlist-app .wl-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    #watchlist-app .wl-icon svg {
+        width: 22px;
+        height: 22px;
+    }
+
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #watchlist-app .wl-card,
+    #watchlist-app .wl-filter,
+    #watchlist-app .wl-links a {
+        transition: none;
+    }
+
+}
+
+#watchlist-app .wl-controls {display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#watchlist-app select {font:inherit;color:inherit;background:transparent;border:1px solid rgba(128,128,128,.5);border-radius:8px;padding:8px;flex:1;min-width:0}
+#watchlist-app select option {color:CanvasText;background:Canvas}
