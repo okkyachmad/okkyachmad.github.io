@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "WL-0002",
+    "title": "Possible Love",
+    "year": "2026",
+    "type": "Film",
+    "platform": "Netflix",
+    "status": "Watchlist",
+    "duration_minutes": "166",
+    "director": "Lee Chang-dong",
+    "age_rating": "18+",
+    "created_at": "2026-12-21",
+    "is_public": true
+  },
+  {
+    "id": "WL-0001",
+    "title": "Agaskar",
+    "year": "2026",
+    "type": "Series",
+    "platform": "Netflix",
+    "status": "Watchlist",
+    "total_episodes": "8",
+    "age_rating": "13+",
+    "created_at": "2026-12-21",
+    "is_public": true
+  }
+]
