@@ -276,3 +276,24 @@
 #watchlist-app .wl-controls {display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 #watchlist-app select {font:inherit;color:inherit;background:transparent;border:1px solid rgba(128,128,128,.5);border-radius:8px;padding:8px;flex:1;min-width:0}
 #watchlist-app select option {color:CanvasText;background:Canvas}
+
+/* V1.1 compact view */
+#watchlist-app .wl-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 12px}
+#watchlist-app .wl-toolbar #wl-count{margin:0}
+#watchlist-app .wl-view-toggle{display:flex;gap:4px}
+#watchlist-app .wl-view-toggle button{border-radius:6px;padding:4px 10px}
+#watchlist-app #wl-list.wl-compact{display:block;border:1px solid rgba(128,128,128,.3);border-radius:10px;overflow:hidden}
+#watchlist-app .wl-compact .wl-card{border:0;border-radius:0;padding:10px 12px;background:transparent}
+#watchlist-app .wl-compact .wl-card+.wl-card{border-top:1px solid rgba(128,128,128,.25)}
+#watchlist-app .wl-compact .wl-header{margin:0;gap:10px}
+#watchlist-app .wl-compact .wl-icon{width:30px;height:30px;border-radius:6px}
+#watchlist-app .wl-compact .wl-icon svg{width:18px;height:18px}
+#watchlist-app .wl-compact h3{font-size:.95em}
+#watchlist-app .wl-compact .wl-category{margin:2px 0 0;font-size:.72em}
+#watchlist-app .wl-compact .wl-links{margin:0 0 0 40px;padding:2px 0 0;border:0;font-size:.8em;gap:6px}
+#watchlist-app .wl-compact .wl-links a{padding:2px 6px}
+#watchlist-app .wl-compact .wl-card:hover{background:rgba(128,128,128,.08)}
+#watchlist-app #wl-search{padding:9px 12px;margin-bottom:10px}
+#watchlist-app #wl-categories{margin-bottom:8px}
+#watchlist-app .wl-controls{margin-bottom:8px}
+#watchlist-app select{font-size:.85em;padding:6px}
