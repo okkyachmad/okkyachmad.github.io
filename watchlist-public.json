@@ -1,5 +1,16 @@
 [
   {
+    "id": "WL-0003",
+    "title": "The Devil's Plan: Season 3",
+    "year": "2026",
+    "type": "Series",
+    "platform": "Netflix",
+    "status": "Watchlist",
+    "age_rating": "13+",
+    "created_at": "2026-12-21",
+    "is_public": true
+  },
+  {
     "id": "WL-0002",
     "title": "Possible Love",
     "year": "2026",
